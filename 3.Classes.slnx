@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01.TopLevelStatements/01.TopLevelStatements.csproj" />
+  <Project Path="02.Classes/02.Classes.csproj" />
+  <Project Path="03.Overloading/03.Overloading.csproj" />
+  <Project Path="HomeWork03/HomeWork03.csproj" />
+</Solution>
