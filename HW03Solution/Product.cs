@@ -8,7 +8,7 @@ internal class Product
     private int stock;
     //  2. Чому поле soldCount можна не ініціалізувати, а локальну змінну — ні?
     private int soldCount;
-    //  4. Чому поле lastBuyer має тип User?
+
     private User? lastBuyer;                          // рівень 2
 
     //  2. ... Що станеться, якщо замість this.name = name; написати name = name;?
