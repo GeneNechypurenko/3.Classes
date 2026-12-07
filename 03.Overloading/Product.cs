@@ -23,10 +23,7 @@ internal class Product
     // ===== Перевантажені методи =====
     public void ApplyDiscount() => this.ApplyDiscount(5);
 
-    public void ApplyDiscount(int percent)
-    {
-        this.price = this.price * (100 - percent) / 100;
-    }
+    public void ApplyDiscount(int percent) => this.price = this.price * (100 - percent) / 100;
 
     public void ApplyDiscount(string promoCode)
     {

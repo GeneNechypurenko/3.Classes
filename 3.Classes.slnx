@@ -3,4 +3,5 @@
   <Project Path="02.Classes/02.Classes.csproj" />
   <Project Path="03.Overloading/03.Overloading.csproj" />
   <Project Path="HomeWork03/HomeWork03.csproj" />
+  <Project Path="HW03Solution/HW03Solution.csproj" Id="38cf1ec8-45b0-452a-a354-ad13b26bf0a7" />
 </Solution>

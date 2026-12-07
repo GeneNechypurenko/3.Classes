@@ -20,10 +20,7 @@ internal class Product                                // internal — видим
     public string GetName() => this.name;
     public int GetStock() => this.stock;
 
-    public void Restock(int quantity)
-    {
-        this.stock += quantity;
-    }
+    public void Restock(int quantity) => this.stock += quantity;   
 
     public bool Sell(int quantity)
     {
